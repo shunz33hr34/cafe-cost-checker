@@ -1,0 +1,19 @@
+{
+  "name": "原価率チェッカー",
+  "short_name": "原価率",
+  "description": "コーヒー出店向けの原価率シミュレーター",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F0EDF5",
+  "theme_color": "#5A4B7C",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
